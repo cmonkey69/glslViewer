@@ -2208,7 +2208,6 @@ void printUsage(char * executableName) {
     std::cerr << "      -ss or --screensaver        # screensaver mode, any pressed key will exit" << std::endl;
     std::cerr << "      --headless                  # headless rendering" << std::endl;
     std::cerr << "      --nocursor                  # hide cursor" << std::endl;
-    std::cerr << "      --nofloor                   # hide cursor" << std::endl;
     std::cerr << "      --noncurses                 # disable ncurses command interface" << std::endl;
     std::cerr << "      --fps <fps>                 # fix the max FPS" << std::endl;
     std::cerr << "      --fxaa                      # set FXAA as postprocess filter" << std::endl;
