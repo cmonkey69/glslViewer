@@ -1,7 +1,8 @@
 [submodule "deps/vera"]
 	path = deps/vera
-	url = https://github.com/patriciogonzalezvivo/vera.git
-	# url = git@github.com:patriciogonzalezvivo/vera.git
+	# url = https://github.com/patriciogonzalezvivo/vera.git
+	url = git@github.com:cmonkey69/vera.git
+	branch = main
 [submodule "deps/pybind11"]
 	path = deps/pybind11
 	url = https://github.com/pybind/pybind11.git
